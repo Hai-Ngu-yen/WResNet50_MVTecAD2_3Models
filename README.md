@@ -1,0 +1,1 @@
+# WResNet50_MVTecAD2_3Models
